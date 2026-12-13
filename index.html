@@ -46,6 +46,7 @@ body{
   font-family:var(--sans);font-weight:300;
   -webkit-font-smoothing:antialiased;text-rendering:optimizeLegibility;
   line-height:1.7;letter-spacing:-.01em;
+  word-break:keep-all;overflow-wrap:break-word;
   overflow-x:hidden;
 }
 body::before{
@@ -130,6 +131,7 @@ h1 em{font-style:normal;color:var(--gold-bright)}
 
 /* ---------- section shell ---------- */
 section{padding:clamp(54px,11vw,96px) 0}
+#diagnose,#archive{scroll-margin-top:64px}
 .sec-head{display:flex;align-items:baseline;justify-content:space-between;gap:18px;margin-bottom:min(7vw,44px)}
 .sec-num{font-family:var(--serif);font-size:13px;color:var(--gold);letter-spacing:.1em}
 h2{
@@ -174,7 +176,7 @@ h2 em{font-style:normal;color:var(--gold-bright)}
 .qback:hover{color:var(--gold)}
 
 /* ---------- result ---------- */
-.result{display:none;animation:rise .55s cubic-bezier(.2,.8,.2,1) both}
+.result{display:none;scroll-margin-top:76px;animation:rise .55s cubic-bezier(.2,.8,.2,1) both}
 .result.on{display:block}
 .res-top{border:1px solid var(--line);border-radius:calc(var(--r) + 6px);padding:clamp(22px,5.6vw,34px);background:linear-gradient(160deg,#15150F 0%,#101010 60%)}
 .chips{display:flex;flex-wrap:wrap;gap:6px;margin-bottom:16px}
