@@ -3,15 +3,16 @@
 Free single-page web app for **519 PICK / 519 STUDIO**.
 
 - Live (GitHub Pages): https://bonny0519-cloud.github.io/519-ai-starter/
+- Paid product linked from the page: 포스타입 `@519studio` post 23859799 — 0원 AI 부업 스타터 키트, 6,900P (25p PDF).
 - What it does: a 3-question diagnostic (daily time / preferred medium / goal) that returns one of six 0-cost AI income pipelines, three free AI tools, a 5-step setup checklist, a realistic timeline, and one ready-to-paste prompt.
 - Free, no login, no personal data collected. Answers are kept in `localStorage` only (checklist state).
 
 ## Structure
 
 - `index.html` — the whole site (inline CSS/JS, no build step)
-- `assets/pretendard-subset.woff2` — self-hosted Korean typeface (SIL OFL) so the page renders the same everywhere
+- `pretendard-subset.woff2` — self-hosted Korean typeface (SIL OFL), subset to the characters used on the page (~82 KB)
 - `og.png` — 1200×630 share card
-- `og.html` — source of `og.png` (screenshot at 1200×630)
+- `og.html` lives outside the repo (design source for `og.png`, rendered at 1200×630)
 
 ## Updating
 
