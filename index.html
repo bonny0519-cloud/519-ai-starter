@@ -1,0 +1,963 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>0원 AI 1인 회사 — 1분 진단 | 519 PICK</title>
+<meta name="description" content="돈 0원, 하루 15분. 3문항만 고르면 내 시간·취향·목표에 맞는 0원 AI 수익 파이프라인과 오늘 바로 쓸 무료 AI 툴 3종, 첫 세팅 체크리스트를 바로 보여드립니다. 가입 없음, 결제 없음.">
+<meta name="theme-color" content="#0D0D0B">
+<meta property="og:type" content="website">
+<meta property="og:title" content="0원 AI 1인 회사 — 1분 진단">
+<meta property="og:description" content="하루 15분, 돈 0원. 내게 맞는 AI 수익 파이프라인 · 무료 툴 3종 · 첫 세팅 체크리스트.">
+<meta property="og:image" content="og.png">
+<meta property="og:locale" content="ko_KR">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230D0D0B'/%3E%3Ctext x='32' y='42' font-family='Georgia,serif' font-size='24' fill='%23C8B48D' text-anchor='middle'%3E519%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;1,300&family=Inter:wght@300;400;500&display=swap" rel="stylesheet">
+<link rel="preload" href="pretendard-subset.woff2" as="font" type="font/woff2" crossorigin>
+<style>
+@font-face{font-family:'Pretendard Variable';src:url('pretendard-subset.woff2') format('woff2');font-weight:100 900;font-style:normal;font-display:swap}
+</style>
+<style>
+:root{
+  --ink:#0D0D0B;
+  --ink-2:#131310;
+  --ink-3:#191916;
+  --ivory:#F4F1E9;
+  --ivory-soft:#DCD7CB;
+  --muted:#8E8A7E;
+  --gold:#C8B48D;
+  --gold-bright:#E0CDAB;
+  --gold-deep:#A98E63;
+  --line:rgba(244,241,233,.12);
+  --line-soft:rgba(244,241,233,.07);
+  --serif:'Cormorant Garamond','Noto Serif KR',Georgia,serif;
+  --sans:'Pretendard Variable',Pretendard,'Noto Sans KR','Inter',-apple-system,BlinkMacSystemFont,system-ui,sans-serif;
+  --pad:clamp(20px,5.5vw,64px);
+  --max:1120px;
+  --r:18px;
+}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{
+  margin:0;background:var(--ink);color:var(--ivory);
+  font-family:var(--sans);font-weight:300;
+  -webkit-font-smoothing:antialiased;text-rendering:optimizeLegibility;
+  line-height:1.7;letter-spacing:-.01em;
+  overflow-x:hidden;
+}
+body::before{
+  content:"";position:fixed;inset:0;pointer-events:none;z-index:1;opacity:.05;
+  background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='3'/%3E%3C/filter%3E%3Crect width='160' height='160' filter='url(%23n)'/%3E%3C/svg%3E");
+  mix-blend-mode:screen;
+}
+::selection{background:var(--gold);color:var(--ink)}
+a{color:inherit;text-decoration:none}
+img{max-width:100%;display:block}
+button{font-family:inherit;color:inherit;background:none;border:0;cursor:pointer}
+.wrap{max-width:var(--max);margin:0 auto;padding:0 var(--pad);position:relative;z-index:2}
+.eyebrow{
+  font-size:10.5px;letter-spacing:.30em;text-transform:uppercase;
+  color:var(--muted);font-weight:400;
+}
+.serif{font-family:var(--serif);font-weight:300;letter-spacing:-.01em}
+.rule{height:1px;background:var(--line);border:0;margin:0}
+.mono{font-variant-numeric:tabular-nums}
+
+/* ---------- nav ---------- */
+.nav{
+  position:sticky;top:0;z-index:50;
+  backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);
+  background:rgba(13,13,11,.72);border-bottom:1px solid var(--line-soft);
+}
+.nav-in{display:flex;align-items:center;justify-content:space-between;gap:16px;height:58px}
+.brand{display:flex;align-items:center;gap:10px;font-size:13px;letter-spacing:.02em}
+.brand b{font-weight:500}
+.brand span{color:var(--muted);font-size:11px;letter-spacing:.18em}
+.nav a.cta-mini{
+  font-size:12px;padding:8px 15px;border:1px solid var(--line);border-radius:999px;
+  color:var(--ivory-soft);white-space:nowrap;
+}
+.nav a.cta-mini:hover{border-color:var(--gold);color:var(--gold)}
+
+/* ---------- hero ---------- */
+.hero{padding:clamp(46px,10vw,104px) 0 clamp(34px,6vw,62px);position:relative}
+.hero .eyebrow{display:flex;align-items:center;gap:10px}
+.hero .eyebrow i{display:block;width:26px;height:1px;background:var(--gold);opacity:.7}
+h1{
+  font-size:clamp(2.55rem,10.2vw,5.4rem);line-height:1.06;font-weight:300;
+  letter-spacing:-.035em;margin:22px 0 0;
+}
+h1 em{font-style:normal;font-weight:450;font-synthesis:none;color:var(--gold-bright);letter-spacing:-.04em}
+.hero p.lede{
+  margin:24px 0 0;max-width:30em;font-size:clamp(.95rem,3.6vw,1.08rem);
+  line-height:1.85;color:var(--ivory-soft);font-weight:300;
+}
+.hero-cta{display:flex;flex-wrap:wrap;align-items:center;gap:14px;margin-top:32px}
+.btn{
+  display:inline-flex;align-items:center;justify-content:center;gap:9px;
+  padding:16px 26px;border-radius:999px;font-size:14.5px;font-weight:500;
+  background:var(--ivory);color:var(--ink);border:1px solid var(--ivory);
+  transition:transform .25s ease,background .25s ease,color .25s;
+  letter-spacing:-.01em;
+}
+.btn:hover{background:var(--gold);border-color:var(--gold)}
+.btn:active{transform:scale(.985)}
+.btn.ghost{background:transparent;color:var(--ivory);border-color:var(--line)}
+.btn.ghost:hover{border-color:var(--gold);color:var(--gold);background:transparent}
+.btn.wide{width:100%}
+.hero-meta{display:flex;flex-wrap:wrap;gap:8px 18px;margin-top:20px;font-size:11.5px;color:var(--muted);letter-spacing:.02em}
+.hero-meta span{display:inline-flex;align-items:center;gap:6px}
+.hero-meta span::before{content:"";width:4px;height:4px;border-radius:50%;background:var(--gold);opacity:.8}
+
+/* ticker */
+.ticker{
+  border-top:1px solid var(--line-soft);border-bottom:1px solid var(--line-soft);
+  overflow:hidden;white-space:nowrap;padding:13px 0;margin-top:clamp(36px,7vw,64px);
+  -webkit-mask-image:linear-gradient(90deg,transparent,#000 8%,#000 92%,transparent);
+  mask-image:linear-gradient(90deg,transparent,#000 8%,#000 92%,transparent);
+}
+.ticker div{display:inline-block;animation:slide 38s linear infinite}
+.ticker span{
+  font-size:11px;letter-spacing:.22em;text-transform:uppercase;color:var(--muted);
+  margin:0 26px;
+}
+.ticker span b{color:var(--gold);font-weight:400}
+@keyframes slide{from{transform:translateX(0)}to{transform:translateX(-50%)}}
+@media (prefers-reduced-motion:reduce){.ticker div{animation:none}}
+
+/* ---------- section shell ---------- */
+section{padding:clamp(54px,11vw,96px) 0}
+.sec-head{display:flex;align-items:baseline;justify-content:space-between;gap:18px;margin-bottom:min(7vw,44px)}
+.sec-num{font-family:var(--serif);font-size:13px;color:var(--gold);letter-spacing:.1em}
+h2{
+  font-size:clamp(1.6rem,6.2vw,2.5rem);font-weight:300;line-height:1.24;
+  letter-spacing:-.03em;margin:10px 0 0;
+}
+h2 em{font-style:normal;color:var(--gold-bright);font-weight:450;font-synthesis:none;letter-spacing:-.03em}
+.sub{color:var(--muted);font-size:13.5px;margin-top:12px;max-width:34em;line-height:1.8}
+
+/* ---------- quiz ---------- */
+.quiz{position:relative}
+.qbar{display:flex;align-items:center;gap:12px;margin-bottom:min(6vw,30px)}
+.qbar .track{flex:1;height:2px;background:var(--line);border-radius:2px;overflow:hidden}
+.qbar .fill{height:100%;width:0;background:var(--gold);transition:width .45s cubic-bezier(.2,.8,.2,1)}
+.qbar .step{font-size:11px;letter-spacing:.16em;color:var(--muted)}
+.step-panel{display:none}
+.step-panel.on{display:block;animation:rise .5s cubic-bezier(.2,.8,.2,1) both}
+@keyframes rise{from{opacity:0;transform:translateY(12px)}to{opacity:1;transform:none}}
+.q-title{font-size:clamp(1.22rem,4.6vw,1.72rem);font-weight:300;line-height:1.42;letter-spacing:-.02em;margin:0 0 6px}
+.q-note{font-size:12.5px;color:var(--muted);margin:0 0 min(6vw,26px)}
+.opts{display:grid;gap:10px}
+.opt{
+  display:flex;align-items:center;gap:14px;width:100%;text-align:left;
+  padding:18px 18px;border:1px solid var(--line);border-radius:var(--r);
+  background:var(--ink-2);transition:border-color .22s,background .22s,transform .18s;
+}
+.opt:hover{border-color:rgba(200,180,141,.5);background:var(--ink-3)}
+.opt:active{transform:scale(.994)}
+.opt .idx{
+  flex:0 0 30px;height:30px;border-radius:50%;border:1px solid var(--line);
+  display:flex;align-items:center;justify-content:center;font-size:11px;color:var(--muted);
+  font-family:var(--serif);transition:.22s;
+}
+.opt .txt{flex:1;min-width:0}
+.opt .txt b{display:block;font-size:14.5px;font-weight:400;letter-spacing:-.01em}
+.opt .txt small{display:block;font-size:12px;color:var(--muted);margin-top:2px;line-height:1.55}
+.opt .arrow{color:var(--muted);font-size:15px;transition:.22s}
+.opt[aria-pressed="true"]{border-color:var(--gold);background:rgba(200,180,141,.07)}
+.opt[aria-pressed="true"] .idx{background:var(--gold);border-color:var(--gold);color:var(--ink)}
+.opt[aria-pressed="true"] .arrow{color:var(--gold);transform:translateX(3px)}
+.qback{margin-top:16px;font-size:12px;color:var(--muted);letter-spacing:.02em}
+.qback:hover{color:var(--gold)}
+
+/* ---------- result ---------- */
+.result{display:none;animation:rise .55s cubic-bezier(.2,.8,.2,1) both}
+.result.on{display:block}
+.res-top{border:1px solid var(--line);border-radius:calc(var(--r) + 6px);padding:clamp(22px,5.6vw,34px);background:linear-gradient(160deg,#15150F 0%,#101010 60%)}
+.chips{display:flex;flex-wrap:wrap;gap:6px;margin-bottom:16px}
+.chip{font-size:10.5px;letter-spacing:.12em;text-transform:uppercase;color:var(--gold);border:1px solid rgba(200,180,141,.35);border-radius:999px;padding:5px 11px}
+.res-name{font-size:clamp(1.5rem,6.4vw,2.3rem);font-weight:300;line-height:1.2;letter-spacing:-.03em;margin:0}
+.res-name em{font-style:normal;color:var(--gold);font-weight:200}
+.res-tag{color:var(--ivory-soft);font-size:13.5px;margin:12px 0 0;line-height:1.8}
+.res-actions{display:flex;flex-wrap:wrap;gap:10px;margin-top:22px}
+.res-actions .btn{padding:13px 20px;font-size:13.5px}
+.pill-link{font-size:12.5px;color:var(--muted);border-bottom:1px solid var(--line);padding-bottom:2px}
+.pill-link:hover{color:var(--gold);border-color:var(--gold)}
+
+.block{margin-top:clamp(30px,6vw,44px)}
+.block-h{display:flex;align-items:baseline;gap:10px;margin-bottom:14px}
+.block-h h3{font-size:15px;font-weight:500;margin:0;letter-spacing:-.01em}
+.block-h span{font-size:10.5px;letter-spacing:.18em;text-transform:uppercase;color:var(--muted)}
+.why{display:grid;gap:0;border-top:1px solid var(--line)}
+.why li{display:flex;gap:14px;padding:15px 0;border-bottom:1px solid var(--line-soft);font-size:13.5px;line-height:1.75;color:var(--ivory-soft);list-style:none}
+.why li b{color:var(--ivory);font-weight:500}
+.why{margin:0;padding:0}
+.why .n{font-family:var(--serif);font-size:12px;color:var(--gold);padding-top:3px;min-width:20px}
+
+.tools{display:grid;gap:10px}
+.tool{
+  display:flex;align-items:center;gap:14px;padding:15px 16px;border:1px solid var(--line);
+  border-radius:14px;background:var(--ink-2);transition:border-color .2s,background .2s;
+}
+.tool:hover{border-color:rgba(200,180,141,.45);background:var(--ink-3)}
+.tool .num{font-family:var(--serif);font-size:12px;color:var(--gold);width:18px}
+.tool .t-body{flex:1;min-width:0}
+.tool b{display:block;font-size:14px;font-weight:500}
+.tool small{display:block;color:var(--muted);font-size:12px;margin-top:2px;line-height:1.55}
+.tool .free{font-size:9.5px;letter-spacing:.13em;text-transform:uppercase;color:var(--gold);border:1px solid rgba(200,180,141,.3);border-radius:999px;padding:3px 8px;white-space:nowrap}
+.tool .go{color:var(--muted);font-size:14px}
+
+.check{display:grid;gap:8px}
+.check li{list-style:none;display:flex;gap:13px;align-items:flex-start;padding:14px 15px;border:1px solid var(--line);border-radius:14px;background:var(--ink-2);cursor:pointer;transition:border-color .2s,background .2s}
+.check li:hover{border-color:rgba(200,180,141,.35)}
+.check .box{
+  flex:0 0 21px;height:21px;border:1px solid var(--line);border-radius:7px;margin-top:1px;
+  display:flex;align-items:center;justify-content:center;transition:.2s;
+}
+.check .box svg{width:11px;height:11px;opacity:0;transition:.2s;stroke:var(--ink);stroke-width:2.4;fill:none}
+.check li.done .box{background:var(--gold);border-color:var(--gold)}
+.check li.done .box svg{opacity:1}
+.check li.done .c-body b{color:var(--muted);text-decoration:line-through;text-decoration-thickness:1px}
+.check .c-body b{display:block;font-size:13.8px;font-weight:400;line-height:1.6}
+.check .c-body small{display:block;font-size:11.8px;color:var(--muted);margin-top:3px;line-height:1.6}
+.check .mins{font-size:10.5px;color:var(--gold);white-space:nowrap;letter-spacing:.06em;padding-top:2px}
+
+.note-grid{display:grid;gap:10px}
+.note{border:1px solid var(--line-soft);border-radius:14px;padding:16px;background:rgba(255,255,255,.014)}
+.note .lbl{font-size:10px;letter-spacing:.18em;text-transform:uppercase;color:var(--gold);margin-bottom:6px}
+.note p{margin:0;font-size:13px;line-height:1.78;color:var(--ivory-soft)}
+
+.promptbox{border:1px solid var(--line);border-radius:16px;overflow:hidden;background:#0F0F0D}
+.promptbox .ph{display:flex;align-items:center;justify-content:space-between;gap:10px;padding:12px 15px;border-bottom:1px solid var(--line-soft)}
+.promptbox .ph span{font-size:10.5px;letter-spacing:.16em;text-transform:uppercase;color:var(--muted)}
+.copybtn{font-size:11px;color:var(--gold);border:1px solid rgba(200,180,141,.35);border-radius:999px;padding:5px 11px;transition:.2s}
+.copybtn:hover{background:rgba(200,180,141,.1)}
+.promptbox pre{
+  margin:0;padding:16px;font-family:ui-monospace,SFMono-Regular,Menlo,monospace;
+  font-size:12.2px;line-height:1.85;color:var(--ivory-soft);white-space:pre-wrap;word-break:keep-all;
+}
+
+/* ---------- locked / archive ---------- */
+.locked-head{max-width:36em}
+.lock-grid{display:grid;grid-template-columns:1fr;gap:12px;margin-top:clamp(26px,5vw,38px)}
+@media(min-width:640px){.lock-grid{grid-template-columns:1fr 1fr}}
+@media(min-width:940px){.lock-grid{grid-template-columns:repeat(3,1fr)}}
+.lock{
+  position:relative;border:1px solid var(--line);border-radius:16px;overflow:hidden;
+  background:var(--ink-2);padding:18px 18px 16px;display:flex;flex-direction:column;gap:10px;
+  transition:border-color .25s,transform .25s;
+}
+.lock:hover{border-color:rgba(200,180,141,.45);transform:translateY(-2px)}
+.lock .kind{font-size:9.5px;letter-spacing:.16em;text-transform:uppercase;color:var(--muted)}
+.lock .bl{
+  filter:blur(5px);opacity:.55;user-select:none;pointer-events:none;
+  font-size:13.5px;line-height:1.6;font-weight:400;letter-spacing:-.01em;
+  transition:filter .3s;
+}
+.lock .bl.sm{font-size:11.5px;color:var(--muted);line-height:1.7;filter:blur(4px)}
+.lock .price{
+  margin-top:auto;padding-top:12px;border-top:1px solid var(--line-soft);
+  display:flex;align-items:center;justify-content:space-between;gap:10px;
+  font-size:13px;color:var(--ivory);
+}
+.lock .price b{font-weight:500;letter-spacing:-.01em}
+.lock .price span{font-size:10.5px;color:var(--muted);letter-spacing:.08em}
+.lock .padlock{
+  position:absolute;top:14px;right:14px;width:26px;height:26px;border-radius:50%;
+  border:1px solid rgba(200,180,141,.4);display:flex;align-items:center;justify-content:center;
+  background:rgba(13,13,11,.7);
+}
+.lock .padlock svg{width:11px;height:11px;fill:none;stroke:var(--gold);stroke-width:1.6}
+
+.buycard{
+  margin-top:clamp(26px,5vw,38px);border:1px solid rgba(200,180,141,.32);border-radius:calc(var(--r) + 6px);
+  padding:clamp(22px,5.4vw,34px);background:
+    radial-gradient(120% 120% at 100% 0%,rgba(200,180,141,.10),transparent 55%),#12120E;
+}
+.buycard h3{font-size:clamp(1.25rem,4.8vw,1.6rem);font-weight:300;margin:0 0 8px;letter-spacing:-.02em}
+.buycard p{color:var(--ivory-soft);font-size:13.5px;line-height:1.8;margin:0 0 18px;max-width:32em}
+.buycard .row{display:flex;flex-wrap:wrap;gap:10px;align-items:center}
+.buycard .fine{font-size:11.5px;color:var(--muted);margin:14px 0 0;line-height:1.7}
+
+/* ---------- faq ---------- */
+.faq{border-top:1px solid var(--line)}
+.faq details{border-bottom:1px solid var(--line-soft)}
+.faq summary{
+  list-style:none;cursor:pointer;padding:19px 0;display:flex;align-items:center;justify-content:space-between;gap:16px;
+  font-size:14.5px;font-weight:400;letter-spacing:-.01em;
+}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary .ic{color:var(--gold);font-size:16px;transition:transform .25s;flex:0 0 auto}
+.faq details[open] summary .ic{transform:rotate(45deg)}
+.faq .a{padding:0 0 20px;color:var(--muted);font-size:13px;line-height:1.85;max-width:40em}
+
+/* ---------- footer ---------- */
+footer{border-top:1px solid var(--line);padding:clamp(38px,7vw,56px) 0 46px}
+.foot-top{display:flex;flex-wrap:wrap;gap:26px;justify-content:space-between;align-items:flex-start}
+.foot-brand{font-family:var(--serif);font-size:26px;letter-spacing:.02em;color:var(--ivory)}
+.foot-brand small{display:block;font-family:var(--sans);font-size:10.5px;letter-spacing:.2em;text-transform:uppercase;color:var(--muted);margin-top:6px}
+.foot-links{display:flex;flex-wrap:wrap;gap:10px}
+.foot-links a{font-size:12.5px;color:var(--ivory-soft);border:1px solid var(--line);border-radius:999px;padding:9px 15px;transition:.2s}
+.foot-links a:hover{border-color:var(--gold);color:var(--gold)}
+.foot-legal{margin-top:34px;font-size:11px;color:var(--muted);line-height:1.9;max-width:46em}
+.foot-legal b{color:var(--ivory-soft);font-weight:400}
+
+/* sticky mobile buy bar */
+.buybar{
+  position:fixed;left:0;right:0;bottom:0;z-index:60;padding:10px 14px calc(10px + env(safe-area-inset-bottom));
+  background:rgba(13,13,11,.92);backdrop-filter:blur(16px);border-top:1px solid var(--line);
+  display:flex;align-items:center;gap:12px;
+  transform:translateY(120%);transition:transform .4s cubic-bezier(.2,.8,.2,1);
+}
+.buybar.on{transform:none}
+.buybar .bb-l{flex:1;min-width:0}
+.buybar .bb-l b{display:block;font-size:12.5px;font-weight:500}
+.buybar .bb-l small{display:block;font-size:10.5px;color:var(--muted)}
+.buybar .btn{padding:12px 18px;font-size:13px;white-space:nowrap}
+@media(min-width:820px){.buybar{display:none}}
+
+.reveal{opacity:0;transform:translateY(18px);transition:opacity .7s cubic-bezier(.2,.8,.2,1),transform .7s cubic-bezier(.2,.8,.2,1)}
+.reveal.in{opacity:1;transform:none}
+@media (prefers-reduced-motion:reduce){.reveal{opacity:1;transform:none;transition:none}}
+</style>
+</head>
+<body>
+
+<div class="nav">
+  <div class="wrap nav-in">
+    <a class="brand" href="#top"><b>519 PICK</b><span>AI STARTER</span></a>
+    <a class="cta-mini" href="#diagnose">1분 진단 →</a>
+  </div>
+</div>
+
+<main id="top">
+  <section class="hero">
+    <div class="wrap">
+      <p class="eyebrow"><i></i>0 won · ai · one person company</p>
+      <h1>돈 0원,<br>하루 15분.<br><em>AI 1인 회사</em></h1>
+      <p class="lede">3문항만 고르면 내 시간·취향·목표에 맞는 <b style="font-weight:500">0원 수익 파이프라인</b>과 오늘 바로 쓸 무료 AI 툴 3종, 첫 세팅 체크리스트가 바로 나옵니다. 가입도, 카드도 필요 없습니다.</p>
+      <div class="hero-cta">
+        <a class="btn" href="#diagnose">내 파이프라인 찾기 <span aria-hidden="true">→</span></a>
+        <a class="btn ghost" href="#archive">6,900원 실행 키트 보기</a>
+      </div>
+      <div class="hero-meta">
+        <span>무료 · 로그인 없음</span>
+        <span>60초</span>
+        <span>초기비용 0원</span>
+      </div>
+    </div>
+    <div class="ticker" aria-hidden="true">
+      <div>
+        <span><b>01</b> 무료 등급만 사용</span><span><b>02</b> 카드 등록 없음</span><span><b>03</b> 재고·배송 없음</span><span><b>04</b> 오늘 30분이면 세팅 끝</span>
+        <span><b>01</b> 무료 등급만 사용</span><span><b>02</b> 카드 등록 없음</span><span><b>03</b> 재고·배송 없음</span><span><b>04</b> 오늘 30분이면 세팅 끝</span>
+      </div>
+    </div>
+  </section>
+
+  <section id="diagnose">
+    <div class="wrap">
+      <div class="sec-head">
+        <div>
+          <p class="sec-num">001 — diagnose</p>
+          <h2>나한테 딱 맞는<br><em>0원 파이프라인</em> 찾기</h2>
+        </div>
+      </div>
+
+      <div class="quiz" id="quiz">
+        <div class="qbar">
+          <span class="step" id="stepLabel">01 / 03</span>
+          <div class="track"><div class="fill" id="fill"></div></div>
+        </div>
+
+        <div class="step-panel on" data-step="0">
+          <p class="q-title">하루에 쓸 수 있는 시간은?</p>
+          <p class="q-note">정확하지 않아도 됩니다. 솔직하게 고르세요.</p>
+          <div class="opts" role="group" aria-label="하루 가능 시간">
+            <button class="opt" data-q="time" data-v="t1" aria-pressed="false">
+              <span class="idx">A</span>
+              <span class="txt"><b>15분</b><small>아이 재우고 잠깐, 하루 한 조각</small></span>
+              <span class="arrow" aria-hidden="true">→</span>
+            </button>
+            <button class="opt" data-q="time" data-v="t2" aria-pressed="false">
+              <span class="idx">B</span>
+              <span class="txt"><b>1시간</b><small>하루 한 블록은 낼 수 있어요</small></span>
+              <span class="arrow" aria-hidden="true">→</span>
+            </button>
+            <button class="opt" data-q="time" data-v="t3" aria-pressed="false">
+              <span class="idx">C</span>
+              <span class="txt"><b>2시간 이상</b><small>제대로 만들어 보고 싶어요</small></span>
+              <span class="arrow" aria-hidden="true">→</span>
+            </button>
+          </div>
+        </div>
+
+        <div class="step-panel" data-step="1">
+          <p class="q-title">손이 편한 쪽은?</p>
+          <p class="q-note">잘하는 게 아니라, 덜 힘든 쪽을 고르세요.</p>
+          <div class="opts" role="group" aria-label="선호 방식">
+            <button class="opt" data-q="mode" data-v="write" aria-pressed="false">
+              <span class="idx">A</span>
+              <span class="txt"><b>글</b><small>블로그·스레드·뉴스레터</small></span>
+              <span class="arrow" aria-hidden="true">→</span>
+            </button>
+            <button class="opt" data-q="mode" data-v="image" aria-pressed="false">
+              <span class="idx">B</span>
+              <span class="txt"><b>이미지</b><small>그림·포스터·도안·배경</small></span>
+              <span class="arrow" aria-hidden="true">→</span>
+            </button>
+            <button class="opt" data-q="mode" data-v="video" aria-pressed="false">
+              <span class="idx">C</span>
+              <span class="txt"><b>영상</b><small>릴스·쇼츠·틱톡</small></span>
+              <span class="arrow" aria-hidden="true">→</span>
+            </button>
+          </div>
+          <button class="qback" data-back>← 이전</button>
+        </div>
+
+        <div class="step-panel" data-step="2">
+          <p class="q-title">지금 목표에 더 가까운 쪽은?</p>
+          <p class="q-note">둘 다 정답입니다. 다만 시작법이 달라집니다.</p>
+          <div class="opts" role="group" aria-label="목표">
+            <button class="opt" data-q="goal" data-v="g1" aria-pressed="false">
+              <span class="idx">A</span>
+              <span class="txt"><b>첫 10만 원</b><small>일단 결제가 한 번 일어나는 경험</small></span>
+              <span class="arrow" aria-hidden="true">→</span>
+            </button>
+            <button class="opt" data-q="goal" data-v="g2" aria-pressed="false">
+              <span class="idx">B</span>
+              <span class="txt"><b>월 100만 원</b><small>한 번 만들면 계속 팔리는 구조</small></span>
+              <span class="arrow" aria-hidden="true">→</span>
+            </button>
+          </div>
+          <button class="qback" data-back>← 이전</button>
+        </div>
+      </div>
+
+      <div class="result" id="result" aria-live="polite">
+        <div class="res-top">
+          <div class="chips" id="resChips"></div>
+          <h3 class="res-name" id="resName"></h3>
+          <p class="res-tag" id="resTag"></p>
+          <div class="res-actions">
+            <a class="btn" href="#archive">내 파이프라인 실행 키트 ↓</a>
+            <button class="btn ghost" id="restart">다시 진단</button>
+            <button class="pill-link" id="shareBtn" style="background:none;border:0;border-bottom:1px solid var(--line)">결과 링크 복사</button>
+          </div>
+        </div>
+
+        <div class="block">
+          <div class="block-h"><h3>왜 이 조합인가</h3><span>reason</span></div>
+          <ul class="why" id="resWhy"></ul>
+        </div>
+
+        <div class="block">
+          <div class="block-h"><h3>오늘 바로 쓸 무료 AI 툴 3종</h3><span>free tier</span></div>
+          <div class="tools" id="resTools"></div>
+        </div>
+
+        <div class="block">
+          <div class="block-h"><h3>첫 세팅 체크리스트</h3><span>1~5 · 눌러서 체크</span></div>
+          <ul class="check" id="resSteps"></ul>
+        </div>
+
+        <div class="block">
+          <div class="block-h"><h3>현실적인 시간표</h3><span>no promise</span></div>
+          <div class="note-grid" id="resNotes"></div>
+        </div>
+
+        <div class="block">
+          <div class="block-h"><h3>지금 복사해서 쓸 프롬프트 1개</h3><span>free sample</span></div>
+          <div class="promptbox">
+            <div class="ph"><span id="promptLabel">prompt sample</span><button class="copybtn" id="copyPrompt">복사</button></div>
+            <pre id="promptText"></pre>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="archive" style="background:linear-gradient(180deg,#0D0D0B 0%,#101009 50%,#0D0D0B 100%)">
+    <div class="wrap">
+      <div class="sec-head">
+        <div class="locked-head">
+          <p class="sec-num">002 — starter kit</p>
+          <h2>여기까지가 <em>무료</em>입니다.<br>그다음은, 실행 키트.</h2>
+          <p class="sub">진단은 '무엇을 할지'까지만 알려줍니다. 실제로 팔리는 문장과 순서는 25쪽 키트에 담았습니다. 6,900원, 결제하면 바로 PDF로 받습니다.</p>
+        </div>
+      </div>
+
+      <div class="lock-grid">
+        <div class="lock">
+          <div class="padlock" aria-hidden="true"><svg viewBox="0 0 24 24"><rect x="5" y="11" width="14" height="9" rx="2"/><path d="M8 11V8a4 4 0 018 0v3"/></svg></div>
+          <p class="kind">part 1 · prompt 30</p>
+          <div class="bl">프롬프트 30종<br>후킹 12 · 카피 10 · 이미지 4 · 자동화 4</div>
+          <div class="bl sm">"첫 문장은 25자 이내, 전부 다른 방식으로 — 숫자 시작 / 질문 / 반전 / 고백"</div>
+          <div class="price"><b>복사해서 바로 사용</b><span>한국어 완성형</span></div>
+        </div>
+        <div class="lock">
+          <div class="padlock" aria-hidden="true"><svg viewBox="0 0 24 24"><rect x="5" y="11" width="14" height="9" rx="2"/><path d="M8 11V8a4 4 0 018 0v3"/></svg></div>
+          <p class="kind">part 2 · routine</p>
+          <div class="bl">하루 15분 / 1시간 / 2시간<br>세 가지 루틴 + 주간 점검</div>
+          <div class="bl sm">"1일차 소재, 2일차 초안, 3일차 업로드 — 15분을 3일로 쪼개면 한 편이 나옵니다"</div>
+          <div class="price"><b>시간이 없어도 돌아감</b><span>3일 분할</span></div>
+        </div>
+        <div class="lock">
+          <div class="padlock" aria-hidden="true"><svg viewBox="0 0 24 24"><rect x="5" y="11" width="14" height="9" rx="2"/><path d="M8 11V8a4 4 0 018 0v3"/></svg></div>
+          <p class="kind">part 3 · approval</p>
+          <div class="bl">플랫폼별 승인 체크리스트<br>포스타입 · 크몽 · Gumroad · KDP · 스톡 · 인포크</div>
+          <div class="bl sm">"미리보기에 개인정보가 없다 / 가격과 구성이 상세 문구와 완전히 일치한다"</div>
+          <div class="price"><b>반려를 줄이는 항목만</b><span>6개 플랫폼</span></div>
+        </div>
+        <div class="lock">
+          <div class="padlock" aria-hidden="true"><svg viewBox="0 0 24 24"><rect x="5" y="11" width="14" height="9" rx="2"/><path d="M8 11V8a4 4 0 018 0v3"/></svg></div>
+          <p class="kind">part 4 · 30 days</p>
+          <div class="bl">첫 30일 캘린더<br>날짜별 할 일 + 자주 막히는 지점 5</div>
+          <div class="bl sm">"1~3일 파이프라인 확정 / 4~7일 결과물 1호 / 8~10일 판매처 등록"</div>
+          <div class="price"><b>무엇을 언제 할지</b><span>30일</span></div>
+        </div>
+        <div class="lock">
+          <div class="padlock" aria-hidden="true"><svg viewBox="0 0 24 24"><rect x="5" y="11" width="14" height="9" rx="2"/><path d="M8 11V8a4 4 0 0 1 8 0v3"/></svg></div>
+          <p class="kind">part 5 · safety</p>
+          <div class="bl">AI 표기 · 저작권 · 광고 고지<br>하면 안 되는 말 4가지</div>
+          <div class="bl sm">"'이걸로 월 300만 원 보장' 대신 '제 경우에는 이렇게 했습니다'"</div>
+          <div class="price"><b>계정 지키는 규칙</b><span>환불·신고 예방</span></div>
+        </div>
+        <div class="lock" style="border-color:rgba(200,180,141,.4);background:linear-gradient(160deg,rgba(200,180,141,.10),#131310)">
+          <p class="kind" style="color:var(--gold)">full kit · 25p pdf</p>
+          <div class="bl" style="filter:none;opacity:1;font-size:14.5px;color:var(--ivory)">0원 AI 부업 스타터 키트<br>A4 · 25쪽 · 바로 내려받기</div>
+          <div class="bl sm" style="filter:none;opacity:1;color:var(--ivory-soft)">표지 · 사용법 · 파이프라인 6종 · 프롬프트 30 · 루틴 · 체크리스트 · 30일 캘린더 · 안전 규칙</div>
+          <div class="price" style="border-top-color:rgba(200,180,141,.3)"><b style="font-size:15px">6,900원</b><span>포스타입 6,900P</span></div>
+        </div>
+      </div>
+
+      <div class="buycard">
+        <h3>키트 받기 <em style="color:var(--gold);font-style:normal">— 6,900원</em></h3>
+        <p>포스타입에서 결제하면 파일이 바로 열립니다. 카드·간편결제 모두 되고, 구매자에게만 공개되는 글로 올려 두었습니다. 25쪽, 인쇄해서 옆에 두고 쓰는 걸 권합니다.</p>
+        <div class="row">
+          <a class="btn" href="https://www.postype.com/@519studio/post/23859799" target="_blank" rel="noopener">6,900원으로 받기 <span aria-hidden="true">↗</span></a>
+          <a class="btn ghost" href="https://link.inpock.co.kr/519pick" target="_blank" rel="noopener">다른 자료 보기</a>
+        </div>
+        <p class="fine">가격은 포스타입 표시가(6,900P = 6,900원)와 동일합니다. 다른 자료(플래너·클립아트·워크북·K-사주)는 프로필 링크허브에서 3,900원부터 볼 수 있습니다.</p>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <div class="wrap">
+      <div class="sec-head">
+        <div>
+          <p class="sec-num">003 — questions</p>
+          <h2>시작 전에<br>가장 많이 묻는 것</h2>
+        </div>
+      </div>
+      <div class="faq">
+        <details>
+          <summary>AI를 한 번도 안 써봤는데 가능할까요? <span class="ic" aria-hidden="true">+</span></summary>
+          <p class="a">진단 결과에 나오는 프롬프트 1개를 복사해서 붙여넣는 것부터 시작합니다. 그게 오늘의 전부입니다. 문법도, 영어도 필요 없습니다.</p>
+        </details>
+        <details>
+          <summary>돈이 드나요? <span class="ic" aria-hidden="true">+</span></summary>
+          <p class="a">이 페이지에서 추천하는 툴 3종은 무료 등급으로 시작할 수 있고, 카드 등록 없이 쓸 수 있는 것들입니다. 무료 한도는 각 서비스 사정에 따라 바뀔 수 있습니다.</p>
+        </details>
+        <details>
+          <summary>얼마나 걸려요? <span class="ic" aria-hidden="true">+</span></summary>
+          <p class="a">첫 결제까지 보통 2~6주입니다. 사람마다 다르고, 저는 수익을 보장하지 않습니다. 대신 첫 달 목표는 금액이 아니라 '판매 1건'으로 잡는 걸 권합니다.</p>
+        </details>
+        <details>
+          <summary>뭘 팔아야 할지 모르겠어요. <span class="ic" aria-hidden="true">+</span></summary>
+          <p class="a">내가 이미 매일 하고 있는 일에서 시작합니다. 아이 간식 고르기, 정리 수납, 차량 관리, 반려동물 — 남에게는 귀찮고 나에게는 익숙한 것이 첫 상품이 됩니다.</p>
+        </details>
+        <details>
+          <summary>아이 키우면서 시간이 날까요? <span class="ic" aria-hidden="true">+</span></summary>
+          <p class="a">그래서 15분 루틴을 따로 만들었습니다. 한 번에 다 하지 않고 3일로 쪼개면, 하루 15분으로도 한 주에 2편이 나옵니다.</p>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <section style="padding-top:0">
+    <div class="wrap">
+      <div class="buycard" style="text-align:center;background:radial-gradient(120% 130% at 50% 0%,rgba(200,180,141,.13),transparent 60%),#12120E">
+        <h3 style="font-size:clamp(1.5rem,6vw,2.1rem)">오늘 15분, 진단부터.</h3>
+        <p style="margin:0 auto 20px;text-align:center">결과는 저장되지 않고 이 브라우저에서만 계산됩니다. 개인정보를 받지 않습니다.</p>
+        <div class="row" style="justify-content:center">
+          <a class="btn" href="#diagnose">1분 진단 하러 가기 ↑</a>
+          <a class="btn ghost" href="https://www.instagram.com/519pick/" target="_blank" rel="noopener">@519pick 보기</a>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="foot-top">
+      <div class="foot-brand">519 PICK<small>zero-cost ai, one-person company</small></div>
+      <div class="foot-links">
+        <a href="https://www.postype.com/@519studio/post/23859799" target="_blank" rel="noopener">스타터 키트</a>
+        <a href="https://link.inpock.co.kr/519pick" target="_blank" rel="noopener">자료실</a>
+        <a href="https://www.instagram.com/519pick/" target="_blank" rel="noopener">인스타그램</a>
+        <a href="https://www.postype.com/@519studio" target="_blank" rel="noopener">포스타입</a>
+        <a href="https://bonny0519-cloud.github.io/519-k-saju/" target="_blank" rel="noopener">무료 K-사주</a>
+      </div>
+    </div>
+    <p class="foot-legal">
+      <b>알려드립니다.</b> 이 페이지는 무료 AI 툴과 디지털 상품 판매로 수익을 만드는 방법을 소개하며, <b>수익을 보장하지 않습니다.</b> 결과는 개인의 시간·실행·시장 상황에 따라 다릅니다.
+      무료 등급의 한도와 정책은 각 서비스가 바꿀 수 있습니다. 표시된 상품 가격은 작성 시점의 실제 판매가이며, 판매처 사정에 따라 달라질 수 있습니다.<br><br>
+      © 2026 519 PICK · 519 STUDIO
+    </p>
+  </div>
+</footer>
+
+<div class="buybar" id="buybar">
+  <div class="bb-l"><b>0원 AI 부업 스타터 키트</b><small>25쪽 PDF · 6,900원</small></div>
+  <a class="btn" href="https://www.postype.com/@519studio/post/23859799" target="_blank" rel="noopener">키트 받기</a>
+</div>
+
+<script>
+(function(){
+  "use strict";
+  var LINKS = {
+    hub: "https://link.inpock.co.kr/519pick",
+    postype: "https://www.postype.com/@519studio",
+    ig: "https://www.instagram.com/519pick/",
+    saju: "https://bonny0519-cloud.github.io/519-k-saju/"
+  };
+
+  /* ---------- pipeline data ---------- */
+  var PIPE = {
+    "write|g1": {
+      key:"write-g1", name:"카피 → 링크 파이프라인", en:"copy · affiliate",
+      tag:"내 경험 한 줄이 글이 되고, 글이 링크가 됩니다. 재고도 배송도 없이 가장 빨리 '읽히는 것'을 만드는 조합입니다.",
+      why:[
+        ["경험이 곧 재료","남에게는 궁금하고 나에게는 지겨운 일상이 가장 잘 읽히는 글감입니다. 리서치가 필요 없습니다."],
+        ["링크 하나로 끝","글 마지막에 링크 1개만 붙이면 됩니다. 링크허브는 무료로 만들 수 있고 심사도 없습니다."],
+        ["실패 비용 0원","글이 안 읽히면 다음 주제로 바꾸면 그만입니다. 잃는 건 15분입니다."]
+      ],
+      tools:[
+        ["ChatGPT","내 메모를 3문장 훅과 5줄 본문으로 바꾸기","https://chatgpt.com"],
+        ["Google Gemini","사진·자료 요약, 팩트 확인","https://gemini.google.com"],
+        ["인포크링크","무료 링크허브. 글 마지막 링크 자리","https://www.inpock.co.kr"]
+      ],
+      steps:[
+        ["내가 매일 하는 일 1개 고르기","아이 간식, 정리, 차량, 반려동물처럼 남이 물어볼 만한 것. 메모장에 후보 5개만 적습니다.","10분"],
+        ["스레드 계정 + 링크허브 만들기","프로필 한 줄 소개, 링크허브에 링크 1개. 상품이 없어도 괜찮습니다.","15분"],
+        ["첫 글 1편 쓰기","경험 1개 + 사진 1장 + 마지막 줄에 링크. 완벽하게 쓰지 말고 일단 올립니다.","20분"],
+        ["AI로 첫 문장 5개 뽑기","같은 글의 첫 문장만 5개 만들어 반응 좋은 걸 다음 글에 씁니다.","10분"],
+        ["같은 형식으로 3편 더","3일 동안 매일 1편. 반응 좋은 주제 1개만 남기고 나머지는 접습니다.","15분/일"]
+      ],
+      notes:[
+        ["첫 결제","보통 2~6주. 첫 달 목표는 판매 1건 — 금액이 아니라 결제가 일어나는 경험입니다."],
+        ["이 조합이 안 맞는 경우","글 쓰는 게 3일 연속 힘들면 이미지 쪽으로 바꾸는 게 낫습니다."]
+      ],
+      prompt:"너는 한국어 카피라이터야. 아래 내 경험 메모를 소재로 스레드용 글을 써줘.\n\n[메모] 오늘 아이 간식으로 산 것, 가격, 왜 샀는지, 아쉬웠던 점\n\n조건\n1) 첫 문장 후보 5개 — 각 25자 이내, 숫자나 반전이 들어가게\n2) 본문 5줄 — 존댓말, 광고 문구 금지, 내가 직접 겪은 것처럼\n3) 마지막 한 줄 — 구매 강요 없이 '더 궁금하면' 톤으로\n4) 이모지는 글당 2개까지만\n5) 과장·최상급 표현(\"최고\", \"완벽\")은 쓰지 마"
+    },
+    "write|g2": {
+      key:"write-g2", name:"롱폼 → 디지털 상품 파이프라인", en:"longform · digital product",
+      tag:"블로그 글 5편이 그대로 PDF 목차가 됩니다. 한 번 만든 상품은 자는 동안에도 팔립니다.",
+      why:[
+        ["글이 상품의 원재료","글 1편 = 챕터 1개. 5편이 모이면 30~40쪽 PDF 한 권이 됩니다."],
+        ["검색은 계속 들어옵니다","숏폼과 달리 일주일 뒤에도 유입이 남습니다. 쌓이는 구조입니다."],
+        ["가격을 올릴 수 있음","목차·구성이 보이면 3,900원이 9,900원이 됩니다. 같은 노동, 다른 포장."]
+      ],
+      tools:[
+        ["ChatGPT","목차 설계·초안·퇴고","https://chatgpt.com"],
+        ["Google Gemini","자료 조사와 요약, 근거 확인","https://gemini.google.com"],
+        ["Canva","PDF 조판과 표지 (무료)","https://www.canva.com"]
+      ],
+      steps:[
+        ["주제 1개를 5개 목차로 쪼개기","'내가 3년 해본 것'을 5개 질문으로 나눕니다. 이게 상품 목차가 됩니다.","20분"],
+        ["1편 쓰고 바로 올리기","1편을 블로그나 뉴스레터에 공개합니다. 공개글이 곧 미리보기입니다.","40분"],
+        ["3주 동안 5편 채우기","주 2편. 중간에 반응 보고 목차를 고칩니다.","1시간×5"],
+        ["PDF로 묶고 표지 붙이기","Canva에서 A4로 조판, 표지 1장. 300DPI 내보내기.","1시간"],
+        ["포스타입·크몽에 등록","가격은 3,900~9,900원 사이에서 시작. 첫 구매 후기를 기다립니다.","30분"]
+      ],
+      notes:[
+        ["월 100만 원의 조건","상품 3~5개가 돌아가고 채널 2개에서 유입될 때 나오는 숫자입니다. 보통 3~6개월."],
+        ["먼저 할 일","5편을 다 쓰기 전에 1편을 공개해 반응을 봅니다. 다 쓰고 아무도 안 읽으면 그게 더 아픕니다."]
+      ],
+      prompt:"너는 전자책 편집자야. 내가 아래 주제로 30쪽짜리 PDF를 만들 거야.\n\n[주제] 아이 간식 고르는 기준\n[독자] 3~7세 아이를 키우는 부모, 예산은 월 10만 원\n\n해줘\n1) 5개 챕터 목차 — 각 챕터 제목은 15자 이내, 클릭하고 싶게\n2) 각 챕터에 들어갈 소제목 3개씩\n3) 1챕터 도입부 300자 샘플\n4) 독자가 바로 쓸 수 있는 체크리스트 1개\n\n금지: 의학적 효능 단정, 과장, \"무조건\""
+    },
+    "image|g1": {
+      key:"image-g1", name:"프린터블 굿즈 파이프라인", en:"printable · design",
+      tag:"이미지 1장이 곧 상품이 됩니다. 도안·포스터·배경화면은 인쇄용 PDF로 묶는 순간 재고 없는 상품이 됩니다.",
+      why:[
+        ["만드는 시간이 짧음","AI로 6장을 먼저 뽑고, 사람이 한 장씩 손봅니다. 30분이면 세트 하나."],
+        ["배송이 없음","PDF·PNG 다운로드라 포장·택배·환불 CS가 거의 없습니다."],
+        ["첫 승인이 붙으면 노출","크몽·포스타입은 첫 상품이 승인되면 그다음이 빨라집니다."]
+      ],
+      tools:[
+        ["Ideogram","글자가 들어간 이미지가 강한 무료 툴","https://ideogram.ai"],
+        ["Canva","A4 조판·PDF 내보내기","https://www.canva.com"],
+        ["Adobe Express","배경 제거·리사이즈 보조","https://www.adobe.com/express/"]
+      ],
+      steps:[
+        ["테마 1개만 고르기","'숲속 동물 포스터'처럼 좁게. 넓게 잡으면 100장을 만들어도 안 팔립니다.","5분"],
+        ["같은 스타일로 6장 뽑기","프롬프트에서 색·선 굵기·여백 문구를 고정하고 주제만 바꿉니다.","25분"],
+        ["A4 PDF로 묶기","Canva에서 6장 + 표지 + 사용법 1장. 인쇄 여백 5mm 확인.","30분"],
+        ["미리보기 2장 공개","전체는 잠그고 2장만 보여줍니다. 이게 구매를 만듭니다.","15분"],
+        ["판매처 1곳에 등록","가격 3,900~6,900원으로 시작. 태그 10개를 꼼꼼히.","25분"]
+      ],
+      notes:[
+        ["첫 결제","보통 2~6주. 상품 1개보다 3개일 때 훨씬 빨리 옵니다."],
+        ["주의","AI가 만든 글자는 깨집니다. 글자는 Canva에서 직접 얹으세요."]
+      ],
+      prompt:"다음 조건으로 아이 방 포스터 6장을 만들 거야. 각 장의 영어 프롬프트를 써줘.\n\n[스타일 고정] soft pastel, thick clean outlines, generous white margin, no text, flat vector look, off-white background\n[주제 6개] 숲속 동물 / 바다 생물 / 탈것 / 과일 / 우주 / 꽃\n\n조건\n- 6개 모두 같은 색 팔레트(먼트·크림·더스티핑크 3색)로 통일\n- 각 프롬프트는 40단어 이내, text/lettering 금지 명시\n- A4 세로 비율(aspect ratio 3:4) 명시"
+    },
+    "image|g2": {
+      key:"image-g2", name:"스톡 · 라이선스 파이프라인", en:"stock · license",
+      tag:"한 세트를 여러 판매처에 동시에 올립니다. 같은 파일이 포스타입·Gumroad·스톡에서 각각 팔립니다.",
+      why:[
+        ["한 번 만들고 여러 곳에","같은 클립아트 100종을 국내는 포스타입, 해외는 Gumroad·스톡에 올립니다."],
+        ["달러로 받습니다","해외 판매는 달러 결제라 단가가 높습니다. 같은 파일, 다른 가격."],
+        ["검색이 계속 일합니다","스톡은 업로드 후 몇 달 뒤에도 다운로드가 발생합니다."]
+      ],
+      tools:[
+        ["Ideogram","일관된 스타일 세트 제작","https://ideogram.ai"],
+        ["Canva","컨택트시트·썸네일 제작","https://www.canva.com"],
+        ["Gumroad","해외 판매(수수료 있음), 카드 결제","https://gumroad.com"]
+      ],
+      steps:[
+        ["카테고리 1개, 100개 세트","'파스텔 아이콘 100종'처럼 숫자가 보이는 상품이 잘 팔립니다.","3~4시간"],
+        ["컨택트시트 1장 만들기","100개를 한 장에 모은 미리보기. 이게 상세페이지 첫 이미지.","40분"],
+        ["국내 판매처 등록","포스타입 또는 크몽. 상업용 사용 범위를 명확히 적습니다.","40분"],
+        ["해외 판매처 등록","Gumroad에 같은 세트를 달러 가격으로. 설명은 영어 3줄이면 충분.","40분"],
+        ["태그·제목 최적화","사람들이 검색할 단어로 제목을 바꿉니다. 2주마다 한 번.","20분"]
+      ],
+      notes:[
+        ["월 100만 원의 조건","세트 3~5개 × 판매처 2~3곳. 누적 다운로드가 붙는 데 3~6개월 걸립니다."],
+        ["주의","'AI로 만들었다'는 표기와 상업용 범위를 상품 설명에 꼭 넣으세요. 분쟁을 막습니다."]
+      ],
+      prompt:"파스텔 클립아트 100종 세트를 만들 거야. 10개 카테고리로 나눠서 각 카테고리의 프롬프트를 써줘.\n\n[스타일 고정] pastel palette (mint, cream, dusty pink, soft butter), thick uniform outline, flat vector, transparent background, centered composition, no text\n[카테고리] 문구 20 / 날씨 14 / 식물 16 / 음식 22 / 동물 18 / 아이콘 10\n\n조건\n- 각 프롬프트는 35단어 이내, 한 아이템만 그리게\n- 1000x1000px 정사각, 300DPI 명시\n- 결과물이 서로 겹치지 않게 아이템 목록을 먼저 확정해서 보여줘"
+    },
+    "video|g1": {
+      key:"video-g1", name:"숏폼 제휴 파이프라인", en:"shortform · affiliate",
+      tag:"얼굴 없이, 제품 컷과 자막만으로도 됩니다. 15초 영상 1편이 링크 하나로 수익과 연결됩니다.",
+      why:[
+        ["새 계정도 밀어줍니다","릴스·쇼츠는 팔로워가 아니라 시청 지속시간으로 퍼집니다. 0명에서 시작 가능."],
+        ["얼굴이 없어도 됩니다","손으로 제품 쓰는 컷 + 자막이면 충분합니다. 말주변이 필요 없습니다."],
+        ["한 편을 3곳에","릴스·쇼츠·틱톡에 같은 영상을 그대로 올립니다. 제작 비용은 한 번."]
+      ],
+      tools:[
+        ["CapCut","무료 편집·자동 자막·템플릿","https://www.capcut.com"],
+        ["Vrew","말소리를 자막으로, 무료 편집","https://vrew.ai"],
+        ["ChatGPT","3초 훅과 15초 대본","https://chatgpt.com"]
+      ],
+      steps:[
+        ["카테고리 1개 정하기","생활템, 주방, 아이 물건처럼 내가 이미 쓰는 것. 3개월은 같은 카테고리.","10분"],
+        ["제품 1개로 3초 훅 만들기","'이거 만 원인데 3년 씁니다' 같은 사실 기반 훅. AI로 5개 뽑아 고릅니다.","15분"],
+        ["15초 영상 1편 촬영","손 클로즈업 3컷이면 끝. 조명은 창가 자연광이면 충분합니다.","25분"],
+        ["자막·BGM 넣고 내보내기","CapCut 자동 자막 → 오탈자만 수정. 세로 9:16.","25분"],
+        ["링크 걸고 3곳 업로드","프로필 링크에 링크허브. 같은 영상을 릴스·쇼츠·틱톡에 올립니다.","20분"]
+      ],
+      notes:[
+        ["첫 결제","보통 2~6주. 조회수보다 '저장'이 많은 영상이 실제로 팔립니다."],
+        ["광고 표기","제휴 링크를 쓰면 '쿠팡 파트너스 활동의 일환' 같은 고지를 영상이나 설명에 넣어야 합니다."]
+      ],
+      prompt:"너는 숏폼 대본 작가야. 15초 릴스 대본을 써줘.\n\n[제품] 냉장고 자석 양념통 6개 세트\n[타깃] 요리할 때 양념 찾느라 시간 쓰는 30~40대\n\n조건\n1) 0~3초 훅 3개 — 과장 없이, 숫자나 상황으로 시작\n2) 3~12초: 손으로 쓰는 장면 지시문 + 자막 3줄 (각 12자 이내)\n3) 12~15초: 저장 유도 한 줄 + 제휴 고지 문구 삽입 위치\n4) 말로 읽지 않아도 되는 자막형 대본으로\n5) \"최고\", \"완벽\", \"무조건\" 금지"
+    },
+    "video|g2": {
+      key:"video-g2", name:"채널 → 브랜드딜 파이프라인", en:"channel · brand deal",
+      tag:"같은 영상을 3개 채널에 돌리며 채널 자산을 쌓습니다. 팔로워가 붙으면 협찬과 내 상품이 따라옵니다.",
+      why:[
+        ["한 편이 세 채널","릴스·쇼츠·틱톡은 같은 파일로 갑니다. 3배 노출, 같은 노동."],
+        ["채널이 자산이 됩니다","조회수가 쌓이면 협찬 제안과 내 상품 판매가 동시에 붙습니다."],
+        ["지속성이 핵심","주 3편을 6개월. 이게 안 되면 위의 모든 게 의미가 없습니다."]
+      ],
+      tools:[
+        ["CapCut","편집·자막·템플릿","https://www.capcut.com"],
+        ["Vrew","자막 자동 생성, 무료","https://vrew.ai"],
+        ["Suno","무료 크레딧으로 BGM 제작","https://suno.com"]
+      ],
+      steps:[
+        ["채널 3개를 같은 이름으로","릴스·쇼츠·틱톡 프로필을 통일합니다. 링크는 링크허브 하나로.","20분"],
+        ["주 3편 배치 생산","일요일에 3편을 한 번에 만들고 평일에 나눠 올립니다.","3시간/주"],
+        ["첫 4주는 실험","같은 카테고리에서 형식만 3가지로 바꿔 봅니다. 훅·길이·자막 위치.","주 3편"],
+        ["반응 채널 1개만 남기기","조회·저장이 가장 잘 나오는 채널에 집중하고 나머지는 재활용만.","4주 후"],
+        ["미디어킷 1장 만들기","채널 수·평균 조회·시청자층 한 장. 협찬 제안에 바로 붙입니다.","1시간"]
+      ],
+      notes:[
+        ["월 100만 원의 조건","채널 1개 3만 팔로워 + 내 상품 2~3개, 또는 협찬 월 1~2건. 보통 6개월 이상."],
+        ["먼저 할 일","6개월을 못 버틸 것 같으면 목표를 '주 3편 6주'로 낮추세요. 그게 실제 시작선입니다."]
+      ],
+      prompt:"너는 숏폼 채널 기획자야. 6개월 운영할 채널의 첫 4주 콘텐츠 캘린더를 짜줘.\n\n[카테고리] 0원 살림 아이디어\n[채널] 인스타 릴스 · 유튜브 쇼츠 · 틱톡 (같은 영상 재활용)\n[제약] 얼굴 노출 없음, 촬영은 손 클로즈업만, 주 3편\n\n조건\n1) 12편의 제목 + 3초 훅 + 촬영 컷 리스트(3컷)\n2) 4주 동안 형식 실험 축을 하나씩 바꾸기(훅 유형 → 길이 → 자막 위치 → BGM)\n3) 각 편에 '저장할 이유' 한 줄\n4) 협찬·제휴 고지가 필요한 편은 표시"
+    }
+  };
+
+  var TIME_ROUTINE = {
+    t1:{label:"15분", note:"하루 15분은 '한 번에 다 하지 않기'가 핵심입니다. 1일차 소재, 2일차 제작, 3일차 업로드. 3일이면 한 편이 나옵니다."},
+    t2:{label:"1시간", note:"하루 1시간은 30분 제작 + 30분 업로드·댓글로 나눕니다. 주 5일이면 한 달에 20편이 쌓입니다."},
+    t3:{label:"2시간+", note:"하루 2시간이면 1일 1편이 가능합니다. 대신 주 1회 '몰아서 만들기' 블록을 두고 2주 치를 미리 뽑아두세요."}
+  };
+  var GOAL_NOTE = {
+    g1:{label:"첫 10만 원", note:"목표는 금액이 아니라 '첫 결제 1건'입니다. 결제가 한 번 일어나면 그다음은 속도가 붙습니다."},
+    g2:{label:"월 100만 원", note:"월 100만 원은 상품 3~5개 + 채널 2개가 돌아갈 때 나오는 숫자입니다. 한 달에 되는 일이 아닙니다."}
+  };
+  var MODE_LABEL = {write:"글", image:"이미지", video:"영상"};
+
+  var state = {time:null, mode:null, goal:null};
+  var panels = Array.prototype.slice.call(document.querySelectorAll(".step-panel"));
+  var fill = document.getElementById("fill");
+  var stepLabel = document.getElementById("stepLabel");
+  var quiz = document.getElementById("quiz");
+  var result = document.getElementById("result");
+  var buybar = document.getElementById("buybar");
+
+  function updateBar(step){
+    var pct = ((step) / 3) * 100;
+    fill.style.width = Math.min(100, Math.max(0, pct)) + "%";
+    stepLabel.textContent = ("0" + Math.min(step + 1, 3)) + " / 03";
+  }
+  function showStep(i){
+    panels.forEach(function(p, k){ p.classList.toggle("on", k === i); });
+    updateBar(i);
+  }
+
+  document.querySelectorAll(".opt").forEach(function(btn){
+    btn.addEventListener("click", function(){
+      var q = btn.getAttribute("data-q");
+      state[q] = btn.getAttribute("data-v");
+      var group = btn.parentElement;
+      Array.prototype.forEach.call(group.querySelectorAll(".opt"), function(o){ o.setAttribute("aria-pressed","false"); });
+      btn.setAttribute("aria-pressed","true");
+      var step = parseInt(group.closest(".step-panel").getAttribute("data-step"), 10);
+      setTimeout(function(){
+        if(step < 2){ showStep(step + 1); }
+        else { render(); }
+      }, 220);
+    });
+  });
+  document.querySelectorAll("[data-back]").forEach(function(b){
+    b.addEventListener("click", function(){
+      var step = parseInt(b.closest(".step-panel").getAttribute("data-step"), 10);
+      showStep(Math.max(0, step - 1));
+    });
+  });
+
+  function render(){
+    var key = state.mode + "|" + state.goal;
+    var p = PIPE[key];
+    if(!p) return;
+    quiz.style.display = "none";
+
+    document.getElementById("resChips").innerHTML =
+      '<span class="chip">' + TIME_ROUTINE[state.time].label + " / day</span>" +
+      '<span class="chip">' + MODE_LABEL[state.mode] + '</span>' +
+      '<span class="chip">' + GOAL_NOTE[state.goal].label + '</span>';
+    document.getElementById("resName").innerHTML = p.name.split(" → ").map(function(t,i,a){
+      return i === 0 ? t : t;
+    }).join(" <em>→</em> ");
+    document.getElementById("resName").innerHTML = p.name.replace(" → ", " <em>→</em> ");
+    document.getElementById("resTag").textContent = p.tag;
+
+    var why = document.getElementById("resWhy");
+    why.innerHTML = p.why.map(function(w, i){
+      return '<li><span class="n">0' + (i+1) + '</span><span><b>' + w[0] + '</b> — ' + w[1] + '</span></li>';
+    }).join("");
+
+    var tools = document.getElementById("resTools");
+    tools.innerHTML = p.tools.map(function(t, i){
+      return '<a class="tool" href="' + t[2] + '" target="_blank" rel="noopener">' +
+        '<span class="num">0' + (i+1) + '</span>' +
+        '<span class="t-body"><b>' + t[0] + '</b><small>' + t[1] + '</small></span>' +
+        '<span class="free">free</span><span class="go" aria-hidden="true">↗</span></a>';
+    }).join("");
+
+    var storeKey = "519as_" + p.key;
+    var done = [];
+    try { done = JSON.parse(localStorage.getItem(storeKey) || "[]"); } catch(e){ done = []; }
+    var steps = document.getElementById("resSteps");
+    steps.innerHTML = p.steps.map(function(s, i){
+      var isDone = done.indexOf(i) > -1;
+      return '<li data-i="' + i + '" class="' + (isDone ? "done" : "") + '">' +
+        '<span class="box"><svg viewBox="0 0 24 24"><path d="M4 12.5l5 5L20 6.5"/></svg></span>' +
+        '<span class="c-body"><b>' + s[0] + '</b><small>' + s[1] + '</small></span>' +
+        '<span class="mins">' + s[2] + '</span></li>';
+    }).join("");
+    Array.prototype.forEach.call(steps.querySelectorAll("li"), function(li){
+      li.addEventListener("click", function(){
+        var i = parseInt(li.getAttribute("data-i"), 10);
+        li.classList.toggle("done");
+        var arr = [];
+        try { arr = JSON.parse(localStorage.getItem(storeKey) || "[]"); } catch(e){ arr = []; }
+        var idx = arr.indexOf(i);
+        if(idx > -1){ arr.splice(idx,1); } else { arr.push(i); }
+        try { localStorage.setItem(storeKey, JSON.stringify(arr)); } catch(e){}
+      });
+    });
+
+    var notes = document.getElementById("resNotes");
+    notes.innerHTML =
+      '<div class="note"><div class="lbl">하루 루틴 · ' + TIME_ROUTINE[state.time].label + '</div><p>' + TIME_ROUTINE[state.time].note + '</p></div>' +
+      '<div class="note"><div class="lbl">목표 · ' + GOAL_NOTE[state.goal].label + '</div><p>' + GOAL_NOTE[state.goal].note + '</p></div>' +
+      '<div class="note"><div class="lbl">' + p.notes[0][0] + '</div><p>' + p.notes[0][1] + '</p></div>' +
+      '<div class="note"><div class="lbl">' + p.notes[1][0] + '</div><p>' + p.notes[1][1] + '</p></div>';
+
+    document.getElementById("promptLabel").textContent = p.key + " · prompt sample";
+    document.getElementById("promptText").textContent = p.prompt;
+
+    result.classList.add("on");
+    updateBar(3);
+    setTimeout(function(){
+      result.scrollIntoView({behavior:"smooth", block:"start"});
+      buybar.classList.add("on");
+    }, 60);
+  }
+
+  document.getElementById("restart").addEventListener("click", function(){
+    state = {time:null, mode:null, goal:null};
+    document.querySelectorAll(".opt").forEach(function(o){ o.setAttribute("aria-pressed","false"); });
+    result.classList.remove("on");
+    buybar.classList.remove("on");
+    quiz.style.display = "";
+    showStep(0);
+    quiz.scrollIntoView({behavior:"smooth", block:"start"});
+  });
+
+  document.getElementById("copyPrompt").addEventListener("click", function(){
+    var txt = document.getElementById("promptText").textContent;
+    var btn = this;
+    function ok(){ btn.textContent = "복사됨 ✓"; setTimeout(function(){ btn.textContent = "복사"; }, 1600); }
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(txt).then(ok).catch(fallback);
+    } else { fallback(); }
+    function fallback(){
+      var ta = document.createElement("textarea");
+      ta.value = txt; ta.style.position = "fixed"; ta.style.opacity = "0";
+      document.body.appendChild(ta); ta.select();
+      try { document.execCommand("copy"); ok(); } catch(e){ btn.textContent = "길게 눌러 복사"; }
+      document.body.removeChild(ta);
+    }
+  });
+
+  document.getElementById("shareBtn").addEventListener("click", function(){
+    var url = location.origin + location.pathname;
+    var btn = this;
+    if(navigator.share){
+      navigator.share({title:"0원 AI 1인 회사 — 1분 진단", url:url}).catch(function(){});
+      return;
+    }
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){
+        btn.textContent = "링크 복사됨 ✓";
+        setTimeout(function(){ btn.textContent = "결과 링크 복사"; }, 1600);
+      });
+    }
+  });
+
+  /* reveal on scroll */
+  var io = new IntersectionObserver(function(entries){
+    entries.forEach(function(e){ if(e.isIntersecting){ e.target.classList.add("in"); io.unobserve(e.target); } });
+  }, {rootMargin:"0px 0px -8% 0px", threshold:.08});
+  document.querySelectorAll(".lock, .buycard, .faq, .sec-head").forEach(function(el){
+    el.classList.add("reveal"); io.observe(el);
+  });
+
+  updateBar(0);
+})();
+</script>
+</body>
+</html>
